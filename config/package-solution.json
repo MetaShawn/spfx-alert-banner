@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "alert-banner-client-side-solution",
+    "id": "199d92a6-6d79-4f4c-8691-a15b484492fc",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Tenant-wide announcement banner from a SharePoint list"
+      },
+      "longDescription": {
+        "default": "Application Customizer that renders active alerts from an Alerts list in the Top placeholder of every modern page."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "alert-banner Feature",
+        "description": "The feature that activates elements of the alert-banner solution.",
+        "id": "fa7f4944-a0de-4598-acb6-eb65a4a0e653",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/alert-banner.sppkg"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://{tenantDomain}/sites/alerts-dev/SitePages/Home.aspx",
+      "customActions": {
+        "9422173a-43f2-420c-9bdc-e7afa1732e93": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "listSiteUrl": "/sites/announcements",
+            "listTitle": "Alerts",
+            "cacheMinutes": 0
+          }
+        }
+      }
+    }
+  }
+}

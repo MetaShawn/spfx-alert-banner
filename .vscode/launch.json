@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SharePoint page (Edge)",
+      "type": "msedge",
+      "request": "launch",
+      "url": "https://yourtenant.sharepoint.com/sites/alerts-dev/SitePages/Home.aspx?loadSPFX=true&debugManifestsFile=https://localhost:4321/temp/build/manifests.js&customActions={\"9422173a-43f2-420c-9bdc-e7afa1732e93\":{\"location\":\"ClientSideExtension.ApplicationCustomizer\",\"properties\":{\"listSiteUrl\":\"/sites/announcements\",\"listTitle\":\"Alerts\",\"cacheMinutes\":0}}}",
+      "webRoot": "${workspaceRoot}",
+      "sourceMaps": true,
+      "sourceMapPathOverrides": {
+        "webpack:///.././src/*": "${webRoot}/src/*",
+        "webpack:///../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../../src/*": "${webRoot}/src/*"
+      }
+    }
+  ]
+}

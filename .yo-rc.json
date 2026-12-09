@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "26.13.0",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "alert-banner",
+    "libraryId": "199d92a6-6d79-4f4c-8691-a15b484492fc",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "alert-banner",
+    "solutionShortDescription": "Tenant-wide announcement banner from a SharePoint list",
+    "skipFeatureDeployment": true,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}
