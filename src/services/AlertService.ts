@@ -48,18 +48,20 @@ export class AlertService {
    * by the caller at render time, so a cached result stays correct as time passes.
    */
   public async getAlerts(): Promise<IAlert[]> {
-    let items = this._readCache();
-    if (!items) {
-      items = await this._web.lists.getByTitle(this._listTitle).items
-        .select(...SELECT)
-        .filter('AlertActive eq 1')
-        .orderBy('Modified', false)
-        .top(MAX_ITEMS)();
-      this._writeCache(items);
-    }
+    const items: IAlertItem[] = this._readCache() ?? await this._fetch();
     return items
       .map(AlertService._toAlert)
       .sort((a, b) => SEVERITY_RANK[a.severity] - SEVERITY_RANK[b.severity]);
+  }
+
+  private async _fetch(): Promise<IAlertItem[]> {
+    const items: IAlertItem[] = await this._web.lists.getByTitle(this._listTitle).items
+      .select(...SELECT)
+      .filter('AlertActive eq 1')
+      .orderBy('Modified', false)
+      .top(MAX_ITEMS)();
+    this._writeCache(items);
+    return items;
   }
 
   private static _toAlert(i: IAlertItem): IAlert {
